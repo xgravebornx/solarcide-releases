@@ -1,7 +1,7 @@
 {
-  "latest": "0.26",
+  "latest": "0.27",
   "min": "0.25",
-  "notes": "Shatterstar is now Solarcide! New: the game can update itself.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.26/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.26/Solarcide-android.apk"
+  "notes": "Gravity Wells pull broken blocks in and burst at the end. Getting stunned now shuts off every weapon except the Blaster. Updates are checked while you play.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.27/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.27/Solarcide-android.apk"
 }
