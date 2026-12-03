@@ -1,7 +1,7 @@
 {
-  "latest": "0.30",
-  "min": "0.25",
-  "notes": "Hold a buy button to keep buying. Gravity Wells shatter nearby blocks when they collapse.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.30/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.30/Solarcide-android.apk"
+  "latest": "0.31",
+  "min": "0.31",
+  "notes": "New: lo-fi background music (Settings > Music volume).",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.31/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.31/Solarcide-android.apk"
 }
