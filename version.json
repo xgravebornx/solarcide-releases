@@ -1,7 +1,7 @@
 {
-  "latest": "0.33",
-  "min": "0.33",
-  "notes": "Every star system has its own lo-fi track, unlocked when you reach it (Settings > Music track). Separate sliders for overall volume, sound effects and music.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.33/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.33/Solarcide-android.apk"
+  "latest": "0.34",
+  "min": "0.34",
+  "notes": "Fixes a crash on Android when the music looped. New: star field background (Settings > Background).",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.34/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.34/Solarcide-android.apk"
 }
