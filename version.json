@@ -1,0 +1,7 @@
+{
+  "latest": "0.26",
+  "min": "0.25",
+  "notes": "Shatterstar is now Solarcide! New: the game can update itself.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.26/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.26/Solarcide-android.apk"
+}
