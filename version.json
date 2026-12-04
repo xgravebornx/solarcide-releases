@@ -1,7 +1,7 @@
 {
-  "latest": "0.36",
+  "latest": "0.37",
   "min": "0.35",
-  "notes": "Safer saves: a backup is always kept and used if the save is ever damaged. DELETE SAVE can no longer be hit by a quick double tap.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.36/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.36/Solarcide-android.apk"
+  "notes": "Meteor showers: every 10th comet is a shower of fast meteors to tap. Bigger, easier-to-read comet rewards. Background grid removed (Settings can turn it back on).",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.37/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.37/Solarcide-android.apk"
 }
