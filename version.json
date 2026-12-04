@@ -1,7 +1,7 @@
 {
-  "latest": "0.44",
+  "latest": "0.45",
   "min": "0.35",
-  "notes": "Plasma Lobber's puddle melts blocks about a third faster. (v0.43: Cluster Bomb drops three harder-hitting bomblets.)",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.44/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.44/Solarcide-android.apk"
+  "notes": "Plasma Lobber melts much deeper: its puddle follows the surface down, two layers at a time.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.45/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.45/Solarcide-android.apk"
 }
