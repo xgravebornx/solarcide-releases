@@ -1,7 +1,7 @@
 {
-  "latest": "0.39",
+  "latest": "0.40",
   "min": "0.35",
-  "notes": "Ricochet Disc slices straight through the planet and ricochets back for another pass. Nova is 2/3 the size. Terraformers rebuild faster. Overclock Drone flies further out.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.39/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.39/Solarcide-android.apk"
+  "notes": "Boomerang Blade flies a loop through the planet and back. Cluster bomblets hop along the planet's edge. Ricochet Disc retired (becomes a Boomerang Blade at the same level).",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.40/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.40/Solarcide-android.apk"
 }
