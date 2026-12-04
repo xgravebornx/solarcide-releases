@@ -1,7 +1,7 @@
 {
-  "latest": "0.34",
-  "min": "0.34",
-  "notes": "Fixes a crash on Android when the music looped. New: star field background (Settings > Background).",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.34/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.34/Solarcide-android.apk"
+  "latest": "0.35",
+  "min": "0.35",
+  "notes": "Fixes the Android crash after boss fights. Long Watch caps at 3 hours and Autopilot at +20% (extra Core Points refunded). Cluster bomblets hit harder. New: Settings > Ship size.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.35/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.35/Solarcide-android.apk"
 }
