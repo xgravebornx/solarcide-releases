@@ -1,7 +1,7 @@
 {
-  "latest": "0.47",
+  "latest": "0.48",
   "min": "0.35",
-  "notes": "Arc Coil fires a short stream of electricity that crackles out in branches. Laser Lance carves a zigzag arch into the planet.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.47/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.47/Solarcide-android.apk"
+  "notes": "Side missions and Star fights now start full screen (the side panel closes). Fixed the Side Missions panel stretching off screen.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.48/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.48/Solarcide-android.apk"
 }
