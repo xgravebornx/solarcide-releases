@@ -1,7 +1,7 @@
 {
-  "latest": "0.40",
+  "latest": "0.41",
   "min": "0.35",
-  "notes": "Boomerang Blade flies a loop through the planet and back. Cluster bomblets hop along the planet's edge. Ricochet Disc retired (becomes a Boomerang Blade at the same level).",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.40/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.40/Solarcide-android.apk"
+  "notes": "Railgun rattles around inside the planet. Storm Caller strikes forked lightning in from the planet's edge. Testing: ON/OFF switch next to each weapon's name.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.41/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.41/Solarcide-android.apk"
 }
