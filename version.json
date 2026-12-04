@@ -1,7 +1,7 @@
 {
-  "latest": "0.37",
+  "latest": "0.38",
   "min": "0.35",
-  "notes": "Meteor showers: every 10th comet is a shower of fast meteors to tap. Bigger, easier-to-read comet rewards. Background grid removed (Settings can turn it back on).",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.37/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.37/Solarcide-android.apk"
+  "notes": "Boss fights show your hull as little copies of your ship. (v0.37: meteor showers, easier-to-read comet rewards, no background grid.)",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.38/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.38/Solarcide-android.apk"
 }
