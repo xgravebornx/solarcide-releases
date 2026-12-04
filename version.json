@@ -1,7 +1,7 @@
 {
-  "latest": "0.35",
+  "latest": "0.36",
   "min": "0.35",
-  "notes": "Fixes the Android crash after boss fights. Long Watch caps at 3 hours and Autopilot at +20% (extra Core Points refunded). Cluster bomblets hit harder. New: Settings > Ship size.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.35/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.35/Solarcide-android.apk"
+  "notes": "Safer saves: a backup is always kept and used if the save is ever damaged. DELETE SAVE can no longer be hit by a quick double tap.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.36/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.36/Solarcide-android.apk"
 }
