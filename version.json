@@ -1,7 +1,7 @@
 {
-  "latest": "0.46",
+  "latest": "0.47",
   "min": "0.35",
-  "notes": "Plasma Lobber's puddle melts at most 4 blocks down from where it lands, keeping its stronger melt.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.46/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.46/Solarcide-android.apk"
+  "notes": "Arc Coil fires a short stream of electricity that crackles out in branches. Laser Lance carves a zigzag arch into the planet.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.47/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.47/Solarcide-android.apk"
 }
