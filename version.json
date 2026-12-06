@@ -1,7 +1,7 @@
 {
-  "latest": "0.50",
+  "latest": "0.51",
   "min": "0.49",
-  "notes": "Terraformers lob builder orbs, side-mission enemies and bosses now scale with your damage, Invasion uses the game's own raiders, Vesper's Star has half the health, and a new ambient music track: Ethereal Drift (Settings > Music track).",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.50/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.50/Solarcide-android.apk"
+  "notes": "The Star of Vesper has 20% less health. Also in v0.50: Terraformers lob builder orbs, side missions scale with your damage, Invasion uses the game's own raiders, and a new ambient music track: Ethereal Drift (Settings > Music track).",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.51/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.51/Solarcide-android.apk"
 }
