@@ -1,7 +1,7 @@
 {
-  "latest": "0.57",
+  "latest": "0.58",
   "min": "0.55",
-  "notes": "Catch every meteor in a meteor shower to bust the planet: it blows apart, pays for every block left, and you move on to the next one. Each catch shows your count out of 18.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.57/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.57/Solarcide-android.apk"
+  "notes": "Stars from Nyx Halo on are rebalanced: the Star of Nyx Halo has about 18B health (was 156B), and each later Star is 6x the one before instead of 15-35x.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.58/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.58/Solarcide-android.apk"
 }
