@@ -1,7 +1,7 @@
 {
-  "latest": "0.51",
+  "latest": "0.52",
   "min": "0.49",
-  "notes": "The Star of Vesper has 20% less health. Also in v0.50: Terraformers lob builder orbs, side missions scale with your damage, Invasion uses the game's own raiders, and a new ambient music track: Ethereal Drift (Settings > Music track).",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.51/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.51/Solarcide-android.apk"
+  "notes": "Quick quests are tougher with bigger rewards, and renew every 2 hours on the even hours. The orange activity bar under Nova is bigger and glows.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.52/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.52/Solarcide-android.apk"
 }
