@@ -1,7 +1,7 @@
 {
-  "latest": "0.52",
+  "latest": "0.53",
   "min": "0.49",
-  "notes": "Quick quests are tougher with bigger rewards, and renew every 2 hours on the even hours. The orange activity bar under Nova is bigger and glows.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.52/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.52/Solarcide-android.apk"
+  "notes": "Star fights now use the whole screen (no more circle), meteor shower meteors are much bigger, and the screen flashes once just before a shower starts.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.53/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.53/Solarcide-android.apk"
 }
