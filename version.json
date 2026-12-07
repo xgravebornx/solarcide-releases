@@ -1,7 +1,7 @@
 {
-  "latest": "0.59",
+  "latest": "0.60",
   "min": "0.59",
-  "notes": "Required update: difficulty is now smooth all the way through (planets, pay and Stars climb evenly, no walls), weapon damage doubles every 20 levels, Collapse pays more the deeper you go, every system has its own color scheme, phones steer the ship like a trackpad in Star fights, shower meteors are a bit smaller, and catching a whole shower mid-warp busts the next planet.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.59/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.59/Solarcide-android.apk"
+  "notes": "Better idle: offline time starts at 4 hours (up to 8 with Long Watch), offline earnings start at 50%, and your ship now clears planets while you're away (1 plus 1 more per 2 hours, stopping before the Star) and banks their Core Points.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.60/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.60/Solarcide-android.apk"
 }
