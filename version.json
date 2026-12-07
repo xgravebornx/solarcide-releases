@@ -1,7 +1,7 @@
 {
-  "latest": "0.55",
+  "latest": "0.56",
   "min": "0.55",
-  "notes": "Required update: beaten Stars collapse into a black hole that swallows your ship and spits it out at the next planet, and the FIGHT THE STAR button sits up top in flashy colors. Also: full-screen Star fights, bigger shower meteors, Warp Memory pays Core Points for skipped planets.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.55/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.55/Solarcide-android.apk"
+  "notes": "Equipped weapons sit at the top of Weapon Mastery, and the weapons and fleet units you're using are highlighted (unused ones are dimmed). The Zen mode button is gone.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.56/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.56/Solarcide-android.apk"
 }
