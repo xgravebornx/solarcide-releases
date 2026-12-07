@@ -1,7 +1,7 @@
 {
-  "latest": "0.54",
-  "min": "0.49",
-  "notes": "Warp Memory now pays the Core Points for every planet it skips after a Collapse. Also since v0.53: full-screen Star fights, bigger shower meteors and a warning flash before showers.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.54/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.54/Solarcide-android.apk"
+  "latest": "0.55",
+  "min": "0.55",
+  "notes": "Required update: beaten Stars collapse into a black hole that swallows your ship and spits it out at the next planet, and the FIGHT THE STAR button sits up top in flashy colors. Also: full-screen Star fights, bigger shower meteors, Warp Memory pays Core Points for skipped planets.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.55/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.55/Solarcide-android.apk"
 }
