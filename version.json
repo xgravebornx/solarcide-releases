@@ -1,7 +1,7 @@
 {
-  "latest": "0.53",
+  "latest": "0.54",
   "min": "0.49",
-  "notes": "Star fights now use the whole screen (no more circle), meteor shower meteors are much bigger, and the screen flashes once just before a shower starts.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.53/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.53/Solarcide-android.apk"
+  "notes": "Warp Memory now pays the Core Points for every planet it skips after a Collapse. Also since v0.53: full-screen Star fights, bigger shower meteors and a warning flash before showers.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.54/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.54/Solarcide-android.apk"
 }
