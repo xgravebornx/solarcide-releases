@@ -1,7 +1,7 @@
 {
-  "latest": "0.58",
-  "min": "0.55",
-  "notes": "Stars from Nyx Halo on are rebalanced: the Star of Nyx Halo has about 18B health (was 156B), and each later Star is 6x the one before instead of 15-35x.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.58/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.58/Solarcide-android.apk"
+  "latest": "0.59",
+  "min": "0.59",
+  "notes": "Required update: difficulty is now smooth all the way through (planets, pay and Stars climb evenly, no walls), weapon damage doubles every 20 levels, Collapse pays more the deeper you go, every system has its own color scheme, phones steer the ship like a trackpad in Star fights, shower meteors are a bit smaller, and catching a whole shower mid-warp busts the next planet.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.59/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.59/Solarcide-android.apk"
 }
