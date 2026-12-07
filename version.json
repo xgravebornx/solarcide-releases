@@ -1,7 +1,7 @@
 {
-  "latest": "0.56",
+  "latest": "0.57",
   "min": "0.55",
-  "notes": "Equipped weapons sit at the top of Weapon Mastery, and the weapons and fleet units you're using are highlighted (unused ones are dimmed). The Zen mode button is gone.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.56/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.56/Solarcide-android.apk"
+  "notes": "Catch every meteor in a meteor shower to bust the planet: it blows apart, pays for every block left, and you move on to the next one. Each catch shows your count out of 18.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.57/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.57/Solarcide-android.apk"
 }
