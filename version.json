@@ -1,7 +1,7 @@
 {
-  "latest": "0.63",
-  "min": "0.59",
-  "notes": "Balance: the Mega ship weapon slot (Slot 7) now matches Slot 5 - 25x Blaster damage with Slot 5's level costs (was 49x). Also recent: Star-fight touch fix, grab comets while holding to steer.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.63/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.63/Solarcide-android.apk"
+  "latest": "0.64",
+  "min": "0.64",
+  "notes": "Required update: three new upbeat 8-bit metal music tracks - Neon Shred, Iron Arcade and Overdrive Nova (pick them in Settings > Music track). Also includes the Mega Slot 7 balance, the Star-fight touch fix, and grabbing comets while you hold to steer.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.64/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.64/Solarcide-android.apk"
 }
