@@ -1,7 +1,7 @@
 {
-  "latest": "0.61",
+  "latest": "0.62",
   "min": "0.59",
-  "notes": "Hold to steer and still grab comets: tap them with a second finger, or sweep your pointer or steering finger over them. Mega ships now open a 7th weapon slot (49x Blaster damage).",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.61/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.61/Solarcide-android.apk"
+  "notes": "Fix: in Star fights on phones, touching the screen again no longer sends the ship flying off before you can steer it. Also in v0.61: grab comets while holding to steer, and Mega ships open a 7th weapon slot.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.62/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.62/Solarcide-android.apk"
 }
