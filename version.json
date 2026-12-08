@@ -1,7 +1,7 @@
 {
-  "latest": "0.64",
+  "latest": "0.65",
   "min": "0.64",
-  "notes": "Required update: three new upbeat 8-bit metal music tracks - Neon Shred, Iron Arcade and Overdrive Nova (pick them in Settings > Music track). Also includes the Mega Slot 7 balance, the Star-fight touch fix, and grabbing comets while you hold to steer.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.64/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.64/Solarcide-android.apk"
+  "notes": "Missiles now lock onto their first target, fly straight if it's destroyed, and fizzle after 3 seconds. Side mission rewards scale with how deep you are: Invasion Star Shards, Dreadnought Core Points and Star Rematch shards all grow with your current system.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.65/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.65/Solarcide-android.apk"
 }
