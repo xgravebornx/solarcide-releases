@@ -1,7 +1,7 @@
 {
-  "latest": "0.62",
+  "latest": "0.63",
   "min": "0.59",
-  "notes": "Fix: in Star fights on phones, touching the screen again no longer sends the ship flying off before you can steer it. Also in v0.61: grab comets while holding to steer, and Mega ships open a 7th weapon slot.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.62/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.62/Solarcide-android.apk"
+  "notes": "Balance: the Mega ship weapon slot (Slot 7) now matches Slot 5 - 25x Blaster damage with Slot 5's level costs (was 49x). Also recent: Star-fight touch fix, grab comets while holding to steer.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.63/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.63/Solarcide-android.apk"
 }
