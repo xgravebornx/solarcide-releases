@@ -1,7 +1,7 @@
 {
-  "latest": "0.60",
+  "latest": "0.61",
   "min": "0.59",
-  "notes": "Better idle: offline time starts at 4 hours (up to 8 with Long Watch), offline earnings start at 50%, and your ship now clears planets while you're away (1 plus 1 more per 2 hours, stopping before the Star) and banks their Core Points.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.60/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.60/Solarcide-android.apk"
+  "notes": "Hold to steer and still grab comets: tap them with a second finger, or sweep your pointer or steering finger over them. Mega ships now open a 7th weapon slot (49x Blaster damage).",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.61/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.61/Solarcide-android.apk"
 }
