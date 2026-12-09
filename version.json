@@ -1,8 +1,8 @@
 {
-  "latest": "0.66",
+  "latest": "0.67",
   "min": "0.64",
-  "notes": "Older 32-bit Android tablets now get their own download and update in-game like phones and PCs.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.66/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.66/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.66/Solarcide-android32.apk"
+  "notes": "Menus always fit the screen again (the X no longer slides off the side), the phone top bar splits around the camera, and two bigger ship sizes: XL and XXL.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.67/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.67/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.67/Solarcide-android32.apk"
 }
