@@ -1,7 +1,8 @@
 {
-  "latest": "0.65",
+  "latest": "0.66",
   "min": "0.64",
-  "notes": "Missiles now lock onto their first target, fly straight if it's destroyed, and fizzle after 3 seconds. Side mission rewards scale with how deep you are: Invasion Star Shards, Dreadnought Core Points and Star Rematch shards all grow with your current system.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.65/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.65/Solarcide-android.apk"
+  "notes": "Older 32-bit Android tablets now get their own download and update in-game like phones and PCs.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.66/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.66/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.66/Solarcide-android32.apk"
 }
