@@ -1,11 +1,18 @@
 # Posts every new Solarcide release to Discord.
 # Needs a repository secret named DISCORD_WEBHOOK (the channel's webhook URL).
-# Without it the job just skips, so releases never fail because of this.
+# The channel is a forum, so each release opens its own thread (thread_name).
+# Without the secret the job just skips, so releases never fail because of this.
+# Re-send a release by hand: gh workflow run discord.yml -f tag=v0.69
 name: Announce release on Discord
 
 on:
   release:
     types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to announce, e.g. v0.69"
+        required: true
 
 jobs:
   discord:
@@ -14,19 +21,23 @@ jobs:
       - name: Post to Discord
         env:
           WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
-          TAG: ${{ github.event.release.tag_name }}
-          NAME: ${{ github.event.release.name }}
-          BODY: ${{ github.event.release.body }}
-          URL: ${{ github.event.release.html_url }}
-          DL: https://github.com/${{ github.repository }}/releases/download/${{ github.event.release.tag_name }}
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
         run: |
           if [ -z "$WEBHOOK" ]; then echo "DISCORD_WEBHOOK secret not set - skipping"; exit 0; fi
+          rel=$(gh api "repos/$REPO/releases/tags/$TAG")
+          NAME=$(jq -r '.name // empty' <<<"$rel"); NAME=${NAME:-Solarcide $TAG}
+          BODY=$(jq -r '.body // ""' <<<"$rel")
+          URL=$(jq -r '.html_url' <<<"$rel")
+          DL="https://github.com/$REPO/releases/download/$TAG"
           payload=$(jq -n \
-            --arg title "${NAME:-Solarcide $TAG} is out!" \
+            --arg thread "$NAME" \
+            --arg title "$NAME is out!" \
             --arg desc "${BODY:0:3500}" \
             --arg url "$URL" \
             --arg links "[Windows]($DL/Solarcide-windows.zip)  |  [Android]($DL/Solarcide-android.apk)  |  [Android 32-bit (older tablets)]($DL/Solarcide-android32.apk)" \
-            '{username: "Solarcide Updates",
+            '{username: "Solarcide Updates", thread_name: $thread,
               embeds: [{title: $title, url: $url, description: $desc, color: 3394815,
                         fields: [{name: "Download", value: $links},
                                  {name: "Already playing?", value: "The game will offer the update next time you start it."}]}]}')
