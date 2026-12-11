@@ -1,8 +1,8 @@
 {
-  "latest": "0.67",
+  "latest": "0.68",
   "min": "0.64",
-  "notes": "Menus always fit the screen again (the X no longer slides off the side), the phone top bar splits around the camera, and two bigger ship sizes: XL and XXL.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.67/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.67/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.67/Solarcide-android32.apk"
+  "notes": "Fixes an odd empty box on the Star Rematch and Savior pages. Also from v0.67: menus always fit the screen, the phone top bar splits around the camera, and XL / XXL ship sizes.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.68/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.68/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.68/Solarcide-android32.apk"
 }
