@@ -1,0 +1,33 @@
+# Posts every new Solarcide release to Discord.
+# Needs a repository secret named DISCORD_WEBHOOK (the channel's webhook URL).
+# Without it the job just skips, so releases never fail because of this.
+name: Announce release on Discord
+
+on:
+  release:
+    types: [published]
+
+jobs:
+  discord:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Post to Discord
+        env:
+          WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          TAG: ${{ github.event.release.tag_name }}
+          NAME: ${{ github.event.release.name }}
+          BODY: ${{ github.event.release.body }}
+          URL: ${{ github.event.release.html_url }}
+          DL: https://github.com/${{ github.repository }}/releases/download/${{ github.event.release.tag_name }}
+        run: |
+          if [ -z "$WEBHOOK" ]; then echo "DISCORD_WEBHOOK secret not set - skipping"; exit 0; fi
+          payload=$(jq -n \
+            --arg title "${NAME:-Solarcide $TAG} is out!" \
+            --arg desc "${BODY:0:3500}" \
+            --arg url "$URL" \
+            --arg links "[Windows]($DL/Solarcide-windows.zip)  |  [Android]($DL/Solarcide-android.apk)  |  [Android 32-bit (older tablets)]($DL/Solarcide-android32.apk)" \
+            '{username: "Solarcide Updates",
+              embeds: [{title: $title, url: $url, description: $desc, color: 3394815,
+                        fields: [{name: "Download", value: $links},
+                                 {name: "Already playing?", value: "The game will offer the update next time you start it."}]}]}')
+          curl -sS --fail-with-body -H "Content-Type: application/json" -d "$payload" "$WEBHOOK"
