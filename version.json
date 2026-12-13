@@ -1,8 +1,8 @@
 {
-  "latest": "0.70",
+  "latest": "0.71",
   "min": "0.64",
-  "notes": "Pulsar Star: its sweeping beams now have an opening you can fly through, in a new random spot every time they fire.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.70/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.70/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.70/Solarcide-android32.apk"
+  "notes": "Collapse rework: a 10-minute cooldown, and Warp Memory runs build their Void Essence back up as you push on. Every deeper Collapse pays more than the last.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.71/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.71/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.71/Solarcide-android32.apk"
 }
