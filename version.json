@@ -1,8 +1,8 @@
 {
-  "latest": "0.73",
+  "latest": "0.74",
   "min": "0.64",
-  "notes": "New Goal Bar: always see what's next (the next Star, your record, and what a Collapse would pay), with a gold NEW BEST! glow.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.73/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.73/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.73/Solarcide-android32.apk"
+  "notes": "Welcome back, properly: see what you can afford right away when you return, and missing a day now just pauses your login streak instead of resetting it.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.74/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.74/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.74/Solarcide-android32.apk"
 }
