@@ -1,8 +1,8 @@
 {
-  "latest": "0.75",
+  "latest": "0.76",
   "min": "0.64",
-  "notes": "Weapon Synergies: after 3 Collapses, 9 hidden weapon pairs power each other up when fitted together. Plus two new Collapse perks, and you can now move the goal bar above the Nova bar.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.75/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.75/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.75/Solarcide-android32.apk"
+  "notes": "New weapon at 5 Collapses: the Solar Flare, a sun-fire beam that heats up the longer it burns a planet and erupts at full heat. Plus a new Collapse perk, Loadout Memory.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.76/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.76/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.76/Solarcide-android32.apk"
 }
