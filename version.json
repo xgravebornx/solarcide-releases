@@ -1,8 +1,8 @@
 {
-  "latest": "0.72",
+  "latest": "0.73",
   "min": "0.64",
-  "notes": "Mega ship slot buff: weapon Slot 7 now matches Slot 6 (36x Blaster damage instead of 25x).",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.72/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.72/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.72/Solarcide-android32.apk"
+  "notes": "New Goal Bar: always see what's next (the next Star, your record, and what a Collapse would pay), with a gold NEW BEST! glow.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.73/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.73/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.73/Solarcide-android32.apk"
 }
