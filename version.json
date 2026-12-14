@@ -1,8 +1,8 @@
 {
-  "latest": "0.74",
+  "latest": "0.75",
   "min": "0.64",
-  "notes": "Welcome back, properly: see what you can afford right away when you return, and missing a day now just pauses your login streak instead of resetting it.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.74/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.74/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.74/Solarcide-android32.apk"
+  "notes": "Weapon Synergies: after 3 Collapses, 9 hidden weapon pairs power each other up when fitted together. Plus two new Collapse perks, and you can now move the goal bar above the Nova bar.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.75/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.75/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.75/Solarcide-android32.apk"
 }
