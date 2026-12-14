@@ -1,8 +1,8 @@
 {
-  "latest": "0.71",
+  "latest": "0.72",
   "min": "0.64",
-  "notes": "Collapse rework: a 10-minute cooldown, and Warp Memory runs build their Void Essence back up as you push on. Every deeper Collapse pays more than the last.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.71/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.71/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.71/Solarcide-android32.apk"
+  "notes": "Mega ship slot buff: weapon Slot 7 now matches Slot 6 (36x Blaster damage instead of 25x).",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.72/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.72/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.72/Solarcide-android32.apk"
 }
