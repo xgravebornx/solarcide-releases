@@ -1,8 +1,8 @@
 {
-  "latest": "0.84",
+  "latest": "0.85",
   "min": "0.80",
-  "notes": "The Codex is open! A collection book in the Quests menu for every weapon, synergy, Star and planet, with bonuses and exclusive looks for each page you finish. And some weapons have started whispering...",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.84/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.84/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.84/Solarcide-android32.apk"
+  "notes": "Show off with the new Run Card (camera button next to mute), fight to nine boss themes, and win ship parts from bosses. Boss lasers now flash before they fire, and later Stars are no longer a wall. Plus, Solarcide has a logo!",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.85/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.85/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.85/Solarcide-android32.apk"
 }
