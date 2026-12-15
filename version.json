@@ -1,8 +1,8 @@
 {
-  "latest": "0.81",
+  "latest": "0.82",
   "min": "0.80",
-  "notes": "Earn your style: 28 trails, auras, shot colours, explosion shapes and ship paints in the new Hangar STYLE tab. Menus are split into tabs, and the Nova starts small and grows as you upgrade it.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.81/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.81/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.81/Solarcide-android32.apk"
+  "notes": "Twice the style: 56 trails, auras, shots, blasts and paints to earn, with bigger auras. Also fixes your ship turning invisible in boss fights.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.82/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.82/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.82/Solarcide-android32.apk"
 }
