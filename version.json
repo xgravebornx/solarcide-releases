@@ -1,8 +1,8 @@
 {
-  "latest": "0.79",
-  "min": "0.77",
-  "notes": "Nova Forge (level up your Nova, new forms), Star bosses with signature attacks and exposed cores, 12-system galaxies ending in a 3-act Galaxy Heart, and Supernova: a full restart for Solar Cores and a new galaxy.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.79/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.79/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.79/Solarcide-android32.apk"
+  "latest": "0.80",
+  "min": "0.80",
+  "notes": "The boss redo: every Star has its own gimmick and breakable parts, big intro cards, Star Relics (permanent bonuses and a Hangar trophy wall), a rebuilt Dreadnought Core with turrets and phases, Hard/Nightmare rematches and the new Boss Rush mission.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.80/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.80/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.80/Solarcide-android32.apk"
 }
