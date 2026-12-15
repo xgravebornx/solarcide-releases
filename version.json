@@ -1,8 +1,8 @@
 {
-  "latest": "0.80",
+  "latest": "0.81",
   "min": "0.80",
-  "notes": "The boss redo: every Star has its own gimmick and breakable parts, big intro cards, Star Relics (permanent bonuses and a Hangar trophy wall), a rebuilt Dreadnought Core with turrets and phases, Hard/Nightmare rematches and the new Boss Rush mission.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.80/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.80/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.80/Solarcide-android32.apk"
+  "notes": "Earn your style: 28 trails, auras, shot colours, explosion shapes and ship paints in the new Hangar STYLE tab. Menus are split into tabs, and the Nova starts small and grows as you upgrade it.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.81/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.81/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.81/Solarcide-android32.apk"
 }
