@@ -1,8 +1,8 @@
 {
-  "latest": "0.85",
-  "min": "0.80",
-  "notes": "Show off with the new Run Card (camera button next to mute), fight to nine boss themes, and win ship parts from bosses. Boss lasers now flash before they fire, and later Stars are no longer a wall. Plus, Solarcide has a logo!",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.85/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.85/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.85/Solarcide-android32.apk"
+  "latest": "0.86",
+  "min": "0.86",
+  "notes": "A new logo intro starring your own ship, a new app icon, and a much stronger Supernova: Stellar Might now triples your damage and credits, so the next galaxy goes about twice as fast.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.86/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.86/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.86/Solarcide-android32.apk"
 }
