@@ -1,8 +1,8 @@
 {
-  "latest": "0.86",
+  "latest": "0.87",
   "min": "0.86",
-  "notes": "A new logo intro starring your own ship, a new app icon, and a much stronger Supernova: Stellar Might now triples your damage and credits, so the next galaxy goes about twice as fast.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.86/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.86/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.86/Solarcide-android32.apk"
+  "notes": "Wear your relics: every Star now has a nose, wings or tail that changes the shape of your ship. They evolve and turn to gold. Plus 62 new looks, sorted from easy to hard.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.87/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.87/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.87/Solarcide-android32.apk"
 }
