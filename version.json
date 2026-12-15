@@ -1,8 +1,8 @@
 {
-  "latest": "0.77",
+  "latest": "0.78",
   "min": "0.77",
-  "notes": "Three new side missions: Event Horizon Heist replaces Gold Rush, plus Sun Dive (10 Collapses) and Comet Chase (20 Collapses), which pay Void Essence. New Collapse perk: Mission Control.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.77/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.77/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.77/Solarcide-android32.apk"
+  "notes": "Run Modifiers at 15 Collapses: pick a twist for your next run (tougher planets, no Nova, fewer slots and more) for bonus Void Essence. Plus a new Collapse perk, Daredevil.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.78/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.78/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.78/Solarcide-android32.apk"
 }
