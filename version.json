@@ -1,8 +1,8 @@
 {
-  "latest": "0.76",
-  "min": "0.64",
-  "notes": "New weapon at 5 Collapses: the Solar Flare, a sun-fire beam that heats up the longer it burns a planet and erupts at full heat. Plus a new Collapse perk, Loadout Memory.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.76/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.76/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.76/Solarcide-android32.apk"
+  "latest": "0.77",
+  "min": "0.77",
+  "notes": "Three new side missions: Event Horizon Heist replaces Gold Rush, plus Sun Dive (10 Collapses) and Comet Chase (20 Collapses), which pay Void Essence. New Collapse perk: Mission Control.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.77/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.77/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.77/Solarcide-android32.apk"
 }
