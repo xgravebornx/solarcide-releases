@@ -1,8 +1,8 @@
 {
-  "latest": "0.78",
+  "latest": "0.79",
   "min": "0.77",
-  "notes": "Run Modifiers at 15 Collapses: pick a twist for your next run (tougher planets, no Nova, fewer slots and more) for bonus Void Essence. Plus a new Collapse perk, Daredevil.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.78/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.78/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.78/Solarcide-android32.apk"
+  "notes": "Nova Forge (level up your Nova, new forms), Star bosses with signature attacks and exposed cores, 12-system galaxies ending in a 3-act Galaxy Heart, and Supernova: a full restart for Solar Cores and a new galaxy.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.79/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.79/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.79/Solarcide-android32.apk"
 }
