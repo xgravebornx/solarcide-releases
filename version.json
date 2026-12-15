@@ -1,8 +1,8 @@
 {
-  "latest": "0.83",
+  "latest": "0.84",
   "min": "0.80",
-  "notes": "Rare planets! Find Geodes, Gold Cores, Derelict Stations with a vault to crack, and Living Planets that bite back. About 1 in 15 new planets.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.83/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.83/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.83/Solarcide-android32.apk"
+  "notes": "The Codex is open! A collection book in the Quests menu for every weapon, synergy, Star and planet, with bonuses and exclusive looks for each page you finish. And some weapons have started whispering...",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.84/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.84/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.84/Solarcide-android32.apk"
 }
