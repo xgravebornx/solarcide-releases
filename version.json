@@ -1,8 +1,8 @@
 {
-  "latest": "0.88",
+  "latest": "0.89",
   "min": "0.86",
-  "notes": "Nine more relics to wear, 18 in all! Win them from rare planets, sieges, Sun Dives, Comet Chases, Boss Rushes and going Supernova. Each one changes the shape of your ship and adds a small bonus.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.88/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.88/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.88/Solarcide-android32.apk"
+  "notes": "Fixed: after a Supernova or Collapse, comets and meteor showers paid far too much, as if you were still in your last run. They now pay for the planet you are on. Credits you already have are yours to keep.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.89/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.89/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.89/Solarcide-android32.apk"
 }
