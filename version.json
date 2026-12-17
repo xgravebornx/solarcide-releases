@@ -1,8 +1,8 @@
 {
-  "latest": "0.90",
+  "latest": "0.91",
   "min": "0.86",
-  "notes": "Bosses fight back! New Stars last about a minute however strong you are, and a Nova takes a big bite instead of ending the fight. Stars you have already beaten go down in about 20 seconds.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.90/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.90/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.90/Solarcide-android32.apk"
+  "notes": "Collapse pays far more the deeper you go: the Void Essence it gives now doubles with every system past the fourth. Your fleet fades on planets far beyond your weapons, so deep systems are a real climb.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.91/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.91/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.91/Solarcide-android32.apk"
 }
