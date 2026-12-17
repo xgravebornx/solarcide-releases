@@ -1,8 +1,8 @@
 {
-  "latest": "0.91",
+  "latest": "0.92",
   "min": "0.86",
-  "notes": "Collapse pays far more the deeper you go: the Void Essence it gives now doubles with every system past the fourth. Your fleet fades on planets far beyond your weapons, so deep systems are a real climb.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.91/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.91/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.91/Solarcide-android32.apk"
+  "notes": "Stuck on a side mission level? Invasion, Savior and Dreadnought Core now let you pick any lower level and farm it for a smaller reward.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.92/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.92/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.92/Solarcide-android32.apk"
 }
