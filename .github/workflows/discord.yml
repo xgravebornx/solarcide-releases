@@ -31,14 +31,21 @@ jobs:
           BODY=$(jq -r '.body // ""' <<<"$rel")
           URL=$(jq -r '.html_url' <<<"$rel")
           DL="https://github.com/$REPO/releases/download/$TAG"
+          # Solarcide 3D rides along in the same release when its files are there.
+          LINKS3D=""
+          if jq -e '.assets[] | select(.name=="Solarcide3D-windows.zip")' <<<"$rel" >/dev/null; then
+            LINKS3D="[Windows]($DL/Solarcide3D-windows.zip)  |  [Android]($DL/Solarcide3D-android.apk)  |  [Android 32-bit (older tablets)]($DL/Solarcide3D-android32.apk)"
+          fi
           payload=$(jq -n \
             --arg thread "$NAME" \
             --arg title "$NAME is out!" \
             --arg desc "${BODY:0:3500}" \
             --arg url "$URL" \
             --arg links "[Windows]($DL/Solarcide-windows.zip)  |  [Android]($DL/Solarcide-android.apk)  |  [Android 32-bit (older tablets)]($DL/Solarcide-android32.apk)" \
+            --arg links3d "$LINKS3D" \
             '{username: "Solarcide Updates", thread_name: $thread,
               embeds: [{title: $title, url: $url, description: $desc, color: 3394815,
-                        fields: [{name: "Download", value: $links},
-                                 {name: "Already playing?", value: "The game will offer the update next time you start it."}]}]}')
+                        fields: ([{name: "Download Solarcide", value: $links}]
+                                 + (if $links3d == "" then [] else [{name: "Download Solarcide 3D (early version)", value: $links3d}] end)
+                                 + [{name: "Already playing?", value: "The game will offer the update next time you start it."}])}]}')
           curl -sS --fail-with-body -H "Content-Type: application/json" -d "$payload" "$WEBHOOK"
