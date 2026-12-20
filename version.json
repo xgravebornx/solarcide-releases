@@ -1,8 +1,8 @@
 {
-  "latest": "0.92",
+  "latest": "0.93",
   "min": "0.86",
-  "notes": "Stuck on a side mission level? Invasion, Savior and Dreadnought Core now let you pick any lower level and farm it for a smaller reward.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.92/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.92/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.92/Solarcide-android32.apk"
+  "notes": "Runs much smoother: the starry background now takes far less work to draw. Also new: Solarcide 3D, an early version with full turning planets, as a separate download.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.93/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.93/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.93/Solarcide-android32.apk"
 }
