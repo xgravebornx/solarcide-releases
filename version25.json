@@ -1,0 +1,8 @@
+{
+  "latest": "0.94",
+  "min": "0.1",
+  "notes": "A small molten core in the middle of each planet, and real holes you can see through where you dig.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.94/Solarcide25-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.94/Solarcide25-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.94/Solarcide25-android32.apk"
+}

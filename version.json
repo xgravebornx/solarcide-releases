@@ -1,8 +1,8 @@
 {
-  "latest": "0.93",
+  "latest": "0.94",
   "min": "0.86",
-  "notes": "Runs much smoother: the starry background now takes far less work to draw. Also new: Solarcide 3D, an early version with full turning planets, as a separate download.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.93/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.93/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.93/Solarcide-android32.apk"
+  "notes": "Nothing new in the original this time, just the matching version number. Solarcide 3D got epic 3D Star fights, and there is a new third version to try: Solarcide 2.5.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.94/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.94/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.94/Solarcide-android32.apk"
 }
