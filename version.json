@@ -1,8 +1,8 @@
 {
-  "latest": "0.96",
+  "latest": "0.97",
   "min": "0.86",
-  "notes": "Nothing new in the original this time, just the matching version number. Solarcide 3D went all in: 3D weapons, Nova shockwave, ringed planets and moons, and every mission in 3D.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.96/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.96/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.96/Solarcide-android32.apk"
+  "notes": "Star fights: the opening in the laser walls now grows with the ship size you pick in Settings.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.97/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.97/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.97/Solarcide-android32.apk"
 }
