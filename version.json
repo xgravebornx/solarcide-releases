@@ -1,8 +1,8 @@
 {
-  "latest": "0.97",
+  "latest": "0.98",
   "min": "0.86",
-  "notes": "Star fights: the opening in the laser walls now grows with the ship size you pick in Settings.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.97/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.97/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.97/Solarcide-android32.apk"
+  "notes": "Nothing new in the original this time, just the matching version number. Solarcide 3D got bigger worlds and 3D comets.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.98/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.98/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.98/Solarcide-android32.apk"
 }
