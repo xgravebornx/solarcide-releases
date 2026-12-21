@@ -1,8 +1,8 @@
 {
-  "latest": "0.99",
+  "latest": "0.99.1",
   "min": "0.86",
-  "notes": "Nothing new in the original this time, just the matching version number. Solarcide 3D got planet shapes, treasure and lock-on for moons and rings.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99/Solarcide-android32.apk"
+  "notes": "Solarcide is now the 3D game! Your progress carries over. New: 18 more ship relics, 50 more looks, 3D menus, and menus close for meteor showers.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.1/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.1/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.1/Solarcide-android32.apk"
 }
