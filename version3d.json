@@ -1,8 +1,8 @@
 {
-  "latest": "0.95",
+  "latest": "0.96",
   "min": "0.1",
-  "notes": "Raiders and your fleet are 3D now and blow apart into 3D blocks. Weapons retuned so planets clear at the original's pace. Your ship sits a little further out.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.95/Solarcide3D-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.95/Solarcide3D-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.95/Solarcide3D-android32.apk"
+  "notes": "3D weapons and a Nova shockwave round the globe; planets with rings, moons and their own air; every mission is 3D now, from the Dreadnought warship to the Heist black hole.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.96/Solarcide3D-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.96/Solarcide3D-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.96/Solarcide3D-android32.apk"
 }

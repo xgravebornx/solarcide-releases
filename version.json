@@ -1,8 +1,8 @@
 {
-  "latest": "0.95",
+  "latest": "0.96",
   "min": "0.86",
-  "notes": "Nothing new in the original this time, just the matching version number. Solarcide 3D got 3D raiders and fleet, and fairer weapon balance.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.95/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.95/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.95/Solarcide-android32.apk"
+  "notes": "Nothing new in the original this time, just the matching version number. Solarcide 3D went all in: 3D weapons, Nova shockwave, ringed planets and moons, and every mission in 3D.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.96/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.96/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.96/Solarcide-android32.apk"
 }
