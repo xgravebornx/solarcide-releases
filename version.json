@@ -1,8 +1,8 @@
 {
-  "latest": "0.94",
+  "latest": "0.95",
   "min": "0.86",
-  "notes": "Nothing new in the original this time, just the matching version number. Solarcide 3D got epic 3D Star fights, and there is a new third version to try: Solarcide 2.5.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.94/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.94/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.94/Solarcide-android32.apk"
+  "notes": "Nothing new in the original this time, just the matching version number. Solarcide 3D got 3D raiders and fleet, and fairer weapon balance.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.95/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.95/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.95/Solarcide-android32.apk"
 }

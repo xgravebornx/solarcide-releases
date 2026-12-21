@@ -1,8 +1,8 @@
 {
-  "latest": "0.94",
+  "latest": "0.95",
   "min": "0.1",
-  "notes": "Star fights rebuilt in 3D: much bigger Stars made of glowing blocks, craters where you hit, epic entrances, phase blasts and deaths.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.94/Solarcide3D-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.94/Solarcide3D-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.94/Solarcide3D-android32.apk"
+  "notes": "Raiders and your fleet are 3D now and blow apart into 3D blocks. Weapons retuned so planets clear at the original's pace. Your ship sits a little further out.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.95/Solarcide3D-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.95/Solarcide3D-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.95/Solarcide3D-android32.apk"
 }
