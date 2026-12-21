@@ -1,8 +1,8 @@
 {
-  "latest": "0.98",
+  "latest": "0.99",
   "min": "0.1",
-  "notes": "Bigger worlds that fill the screen, icy 3D comets, bigger and brighter satellites and drones, and your ship stays on screen.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.98/Solarcide3D-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.98/Solarcide3D-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.98/Solarcide3D-android32.apk"
+  "notes": "Planet shapes and sizes, hidden treasure geodes, lock-on for moons and rings, and a smoother Nova on phones.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99/Solarcide3D-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99/Solarcide3D-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99/Solarcide3D-android32.apk"
 }
