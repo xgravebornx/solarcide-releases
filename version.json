@@ -1,8 +1,8 @@
 {
-  "latest": "0.99.1",
+  "latest": "0.99.2",
   "min": "0.86",
-  "notes": "Solarcide is now the 3D game! Your progress carries over. New: 18 more ship relics, 50 more looks, 3D menus, and menus close for meteor showers.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.1/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.1/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.1/Solarcide-android32.apk"
+  "notes": "Cats, camo and bullet shapes! New: Kitty aura and blast, 8 camo paints, a BULLETS style with 10 shot shapes, relics in your ship's paint, and half the explosion debris.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.2/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.2/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.2/Solarcide-android32.apk"
 }
