@@ -1,8 +1,8 @@
 {
-  "latest": "0.99.4",
+  "latest": "0.99.5",
   "min": "0.86",
-  "notes": "New side mission: Gauntlet Run! Fly a canyon cut through your planet, blast gates, dodge fences, turrets and mines, grab crates, and break the Gate Guardian. Plus a zoomed-out, self-pacing Event Horizon Heist.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.4/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.4/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.4/Solarcide-android32.apk"
+  "notes": "Gauntlet Run flies in 3D! Climb and dive, auto speed (pull down to slow), fly over pillars and under fences, a towering carved canyon, and planet colours everywhere.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.5/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.5/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.5/Solarcide-android32.apk"
 }
