@@ -1,8 +1,8 @@
 {
-  "latest": "0.99.2",
+  "latest": "0.99.3",
   "min": "0.86",
-  "notes": "Cats, camo and bullet shapes! New: Kitty aura and blast, 8 camo paints, a BULLETS style with 10 shot shapes, relics in your ship's paint, and half the explosion debris.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.2/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.2/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.2/Solarcide-android32.apk"
+  "notes": "Spiders and webs! New: Spider's Web aura, Cobweb and Spider blasts, Spider Silk trail, Black Widow paint, web and spider bullets. Redone cat and skull shapes, a fixed Event Horizon Heist, and 3D Heist and Dreadnought planets.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.3/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.3/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.3/Solarcide-android32.apk"
 }
