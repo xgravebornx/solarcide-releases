@@ -1,8 +1,8 @@
 {
-  "latest": "0.99.6",
+  "latest": "0.99.6.1",
   "min": "0.86",
-  "notes": "Up to 9 weapons! Mega ships now add an extra slot on top of Seventh Sun, with a new Slot 9. Plus smoother Gauntlet flying that stays where you let go.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.6/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.6/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.6/Solarcide-android32.apk"
+  "notes": "Weapon slot fixes: every slot now scales evenly (Slot 7 49x, Slot 8 64x, Slot 9 81x), and the Mega ship slot costs just 1M and hits like Slot 7.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.6.1/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.6.1/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.6.1/Solarcide-android32.apk"
 }
