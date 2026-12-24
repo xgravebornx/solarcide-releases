@@ -1,8 +1,8 @@
 {
-  "latest": "0.99.6.1",
+  "latest": "0.99.7",
   "min": "0.86",
-  "notes": "Weapon slot fixes: every slot now scales evenly (Slot 7 49x, Slot 8 64x, Slot 9 81x), and the Mega ship slot costs just 1M and hits like Slot 7.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.6.1/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.6.1/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.6.1/Solarcide-android32.apk"
+  "notes": "The Gauntlet is rebuilt as a squad shooter-runner: shoot the numbered blocks, fly through gates to grow your squad, beat the gunships and take down the Guardian.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.7/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.7/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.7/Solarcide-android32.apk"
 }
