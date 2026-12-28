@@ -1,8 +1,8 @@
 {
-  "latest": "0.99.7.3",
+  "latest": "0.99.7.4",
   "min": "0.86",
-  "notes": "The Dreadnought is now a battleship you break apart, with a different ship every mark. Settings tabs, Nova lock, smoother relics page.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.7.3/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.7.3/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.7.3/Solarcide-android32.apk"
+  "notes": "New 3D star map: fly through your galaxy and into its systems. More room to dodge in the Dreadnought fight.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.7.4/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.7.4/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.7.4/Solarcide-android32.apk"
 }
