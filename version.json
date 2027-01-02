@@ -1,8 +1,8 @@
 {
-  "latest": "0.99.7.6",
+  "latest": "0.99.7.7",
   "min": "0.86",
-  "notes": "Bigger Supernova payouts (with back pay), the Terraformer is now a small ship in Sun and Heart fights, and new unlocks glow in the menus.",
-  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.7.6/Solarcide-windows.zip",
-  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.7.6/Solarcide-android.apk",
-  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.7.6/Solarcide-android32.apk"
+  "notes": "Beat the Galaxy Heart? A gold GO SUPERNOVA button now shows the way to the next galaxy. The Dreadnought also sits higher, with more room to dodge.",
+  "windows": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.7.7/Solarcide-windows.zip",
+  "android": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.7.7/Solarcide-android.apk",
+  "android32": "https://github.com/xgravebornx/solarcide-releases/releases/download/v0.99.7.7/Solarcide-android32.apk"
 }
